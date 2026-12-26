@@ -1,11 +1,11 @@
 {
   "Desktop": {
-    "Version": "1.5.6",
-    "Url": "https://github.com/teslaoruz/mizan-releases/releases/download/1.5.6/Mizan-1.5.6-app-windows.zip",
-    "Sha256": "0fbce6374b15f229454cf3f9eea0d99c93216626aab913d038c3c094783149fb",
-    "Size": 99282174,
+    "Version": "1.5.7",
+    "Url": "https://github.com/teslaoruz/mizan-releases/releases/download/1.5.7/Mizan-1.5.7-app-windows.zip",
+    "Sha256": "82dc434b8376c4426f962d5abb5325d787ee31e1b4b7399bf6036c449b0077c6",
+    "Size": 99312040,
     "Product": "mizan",
-    "ReleaseDate": "2026-12-22",
+    "ReleaseDate": "2026-12-26",
     "MinLicenseSchema": 4,
     "RequiredFeatures": null,
     "Requires": "Windows 10 (1809) or later, 64-bit; self-contained, no .NET install needed",
